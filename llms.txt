@@ -1,0 +1,19 @@
+# game-listing-background-queue
+
+> A typed Python workflow for removing backgrounds from player game listing art.
+
+## What this repository proves
+
+User outcome: A focused migration example that turns player art into a moderation-ready listing.
+Use case: game listing cutouts
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `image.background_remove`
+
+Infrai capabilities used: image.background_remove, storage.bucket.create, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_background_listing.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
